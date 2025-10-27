@@ -1,0 +1,25 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/tabs/TabPage",
+    "pages/tabs/TitlePage",
+    "pages/tabs/ImagePage",
+    "pages/tabs/TitleImagePage",
+    "pages/tabs/TitleAveragePage",
+    "pages/tabs/TitleOverlayPage",
+    "pages/indicators/IndicatorPage",
+    "pages/indicators/IndicatorImagePage",
+    "pages/indicators/IndicatorColorPage",
+    "pages/indicators/IndicatorWidthPage",
+    "pages/indicators/IndicatorCustomPage",
+    "pages/background/BackgroundPage",
+    "pages/background/BackgroundColorPage",
+    "pages/background/BackgroundImagePage",
+    "pages/background/BackgroundCustomColorPage",
+    "pages/background/BackgroundCustomImagePage",
+    "pages/pagescroll/PageScrollPage",
+    "pages/pagescroll/WeiboPage",
+    "pages/pagescroll/MainRefreshPage",
+    "pages/pagescroll/ListRefreshPage"
+  ]
+}
